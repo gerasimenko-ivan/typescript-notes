@@ -24,6 +24,8 @@ trueOrFalse('false'); // non-empty string
 trueOrFalse('abc');  // non-empty string
 trueOrFalse('0');    // non-empty string
 trueOrFalse(1);      // non-zero number
+trueOrFalse(11.11);  // non-zero number
+trueOrFalse(10_000); // non-zero number
 trueOrFalse(-1);     // non-zero number
 trueOrFalse({});         // empty object — still truthy
 trueOrFalse({ a: 123 }); // definitely non-empty object
