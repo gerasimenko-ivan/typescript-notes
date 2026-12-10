@@ -27,6 +27,6 @@ console.log('lastElement', lastElement); // lastElement 'undefined'
 
 /*
  * See also:
- * - src/03-data-types/40-arrays/22-array-pop-remove-element.ts
+ * - src/03-data-types/40-array/22-array-pop-remove-element.ts
  *    └──  Array.prototype.pop()
  */
