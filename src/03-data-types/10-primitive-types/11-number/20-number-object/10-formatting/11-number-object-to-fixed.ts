@@ -3,8 +3,9 @@ export {};
 /*
  * Number Object. Formatting. toFixed()
  *
- * toFixed rounds half away from zero
- * (half-up for positives, half-down for negatives).
+ * toFixed() rounds half away from zero
+ * (half-up for positives, half-down for negatives),
+ * returns this value as a string.
  *
  * But be careful because the input is a binary float,
  * not the decimal you typed.
