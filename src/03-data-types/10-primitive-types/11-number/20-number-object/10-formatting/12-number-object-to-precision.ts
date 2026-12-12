@@ -1,3 +1,5 @@
+import { logRangeError } from '../../../../../06-exception-handling/90-exception-logging/00-log-range-error.ts';
+
 export {};
 
 /*
@@ -51,3 +53,11 @@ console.log((123000789).toPrecision(7)); // Output: '1.230008e+8'
 // Trailing zeros are preserved to maintain precision:
 console.log((1002).toPrecision(5));      // Output: '1002.0'
 console.log((10002).toPrecision(4));      // Output: '1.000e+4'
+
+// RangeError (argument should be integer in range [0; 100]:
+try { (123).toPrecision(101); } catch (e) { logRangeError(e) }
+try { (123).toPrecision(-1); }  catch (e) { logRangeError(e) }
+
+// No error (result is the same as .toPrecision(100)):
+console.log((123).toPrecision(100.999));
+// Output: '123.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000'
